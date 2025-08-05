@@ -1,0 +1,124 @@
+.cart-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+  background: #659b62;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.cart-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+  transition: transform 0.3s;
+}
+
+.cart-box:hover {
+  transform: scale(1.02);
+}
+
+.cart-box img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.cart-box h2 {
+  font-size: 26px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.cart-box p {
+  font-size: 18px;
+  color: #555;
+}
+
+.quantity-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.quantity-controls button {
+  background-color: #007bff;
+  color: #fff;
+  font-size: 22px;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.quantity-controls button:hover {
+  background-color: #0056b3;
+}
+
+.quantity-controls span {
+  font-size: 20px;
+  min-width: 40px;
+  display: inline-block;
+  text-align: center;
+}
+
+.total-price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #111;
+  margin-top: 10px;
+}
+.cart-box button {
+  background-color: #28a745;
+  color: #fff;
+  font-size: 18px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  margin: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cart-box button:hover {
+  background-color: #218838;
+}
+
+.cart-box button:last-child {
+  background-color: #007bff;
+}
+
+.cart-box button:last-child:hover {
+  background-color: #0056b3;
+}
+
+.popup-message {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #f0f3f0;
+  color: rgb(0, 0, 0);
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 999;
+  animation: fadeInOut 2.5s ease-in-out;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(-20px); }
+  10% { opacity: 1; transform: translateY(0); }
+  90% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-20px); }
+}
+ 
